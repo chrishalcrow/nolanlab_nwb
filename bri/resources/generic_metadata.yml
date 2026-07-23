@@ -1,0 +1,102 @@
+NWBFile:
+  keywords:
+    - open field
+    - objects
+    - medial entorhinal cortex
+    - lateral entorhinal cortex
+    - grid cells
+    - electrophysiology
+    - optogenetics
+    - memory
+
+  experiment_description: >
+    Extracellular recordings of neurons in the mouse medial entorhinal cortex (MEC)
+    during free exploration of a 100 x 100 cm openfield arena. Each session contains
+    trials with and without an object present (see protocols). Sessions may also include optogenetic
+    activation or suppression of inputs from lateral entorhinal cortex (LEC) fan cells
+    to the MEC (see stimulus_notes).
+
+  session_id: inherited
+
+  experimenter:
+    - Vandrey, Brianna
+    - Meng, Alyssa 
+
+  institution: University of Edinburgh
+  lab: Matthew Nolan
+
+  surgery: >
+    Mice were surgically implanted under anaesthesia with a microdrive containing bundle of four tetrodes
+    and an optic fibre. All surgeries were performed by Brianna Vandrey. Tetrodes were implanted to target
+    MEC. For this session tetrodes were lowered by DEPTHmm relative to an experimental baseline. A higher
+    value means the location is more superficial. These values should only be compared per-mouse, as they
+    are relative to the individual surgery.
+
+  pharmacology: >
+    Isoflurane was used during surgery. Vetergesic jelly was applied post-surgery.
+    Carprofen and Buprenorphine were administered subcutaneously at recommended doses.
+
+  source_script: None
+  source_script_file_name: None
+
+  notes: |
+    Sessions involved recording extracellular activity of mouse MEC neurons during
+    freely moving exploration of a 100 x 100 cm openfield arena.
+
+    The arena was a metal box with a square floor, removable metal walls, a metal
+    frame (Frame parts from Kanya UK, C01-1, C20-10, A33-12, B49-75, B48-75, A39-31,
+    ALU3), and an A4-sized cue card fixed to one wall. Each recording session
+    included trials with or without an object. Objects were household items
+    (e.g. glass jar). Trials typically lasted 15–20 minutes or until the mouse had
+    adequately explored the arena.
+
+  protocol:
+    0) Arena empty for all trials, optogenetic activation at the end of the session
+    1) empty - object - empty - optogenetic activation
+    2) empty - object with inhibition of LEC projections - object - empty - optogenetic activation
+    3) empty - object - object in different location - empty - optogenetic activation
+    4) object present for all trials, optogenetic activation at the end of the session
+    5) empty - object - empty - object - empty - optogenetic activation
+    6) empty - object - object with activation/inhibition of LEC projections - object - empty
+
+  virus:
+    AAV2-FLEX-EF1a-DIO-hChR2(H134R)-EYFP, titer 4x10e12 GC/ml, UNC Vector Core
+    AAV1/2-pCAG-FLEX-EGFP-WPRE, titer 2.3x10e13 GC/ml, Addgene 51502
+    AAV9-Ef1a-DIO-PPO-Venus, titer 2.3x10e12 GC/ml, Addgene 139505
+
+  data_collection: |
+    The microdrive was connected to an OpenEphys (OE) acquisition board and desktop
+    computer using an SPI cable (Intan Technologies, Part No. C3216) via a custom
+    3D-printed commutator containing an SPI cable adapter board (Intan Technologies,
+    Part No. C3430).
+
+    Signals were filtered between 2.5 and 7603.8 Hz. The position of the mouse and
+    object(s) was tracked using a ceiling-mounted camera (Logitech B525, 1280 x 720
+    pixels, RS components 795-0876) and processed using customised Bonsai scripts.
+
+    Data were synced offline using TTL pulses delivered to the OE acquisition system
+    and Bonsai tracking pipeline. For optogenetic stimulations, the optic fiber stub
+    was connected to a PlexBright LD-1 Single Channel LED driver via a 465 nm
+    PlexBright Compact LED module and a PlexBright high-durability patch cable
+    (Part 94021-150). TTL pulses corresponding to each light pulse were delivered
+    to both the OE acquisition board and the Bonsai tracking pipeline.
+
+  stimulus_notes: |
+    For experiments with activation of LEC projections to the MEC, pulses of blue
+    light (465 nm, 3 ms, at 10 or 0.5 Hz) were delivered through an optic fiber
+    either at the end of the session (protocols 0, 1, 3–5) or during the session
+    (protocol 6).
+
+    For GFP-control experiments and for suppression of LEC projections to the MEC,
+    blue light pulses (465 nm, 10 ms, at 10 Hz) were delivered during exploration of
+    the open-field arena while an object was present (protocols 2 and 6).
+
+Subject:
+  description: Sourced from MMRRC (RRID MMRRC_034614-UCD), bred in-house
+  genotype: Heterozygous Cre positive
+  sex: M and F
+  species: Mus musculus
+  subject_id: inherited
+  weight: various
+  date_of_birth: various
+  strain: Tg(Sim1cre)KH21Gsat/Mmucd with C57BL/6J background

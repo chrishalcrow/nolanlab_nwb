@@ -1,0 +1,59 @@
+NWBFile:
+  keywords:
+    - vr
+    - of
+    - virtual reality
+    - open field
+    - mice
+    - MEC
+    - entorhinal cortex
+    - grid cells
+    - grid
+    - ramping
+    - ramp cells
+    - continuous code
+    - discrete code
+    - beaconing
+    - path integration
+    - memory
+  experiment_description: Extracellular recording of medial entorhinal cortex in mice 
+    during free exploration in a 100 x 100 cm open field and a virtual reality location
+    memory task (see Tennant et al., 2018, 2022, Clark and Nolan, 2024)
+  session_id: inherited
+  experimenter:
+    - Hua, Junji
+  institution: University of Edinburgh
+  lab: Nolan Lab
+  source_script: None
+  source_script_file_name: None
+  notes: "Experimental days involved recording from mice in the open arena and then\
+    \ in the virtual location memory task.
+    \ The open arena consisted of a metal box with a square floor area, removable\
+    \ metal walls, metal frame (Frame parts from Kanya UK, C01-1, C20-10, A33-12,\
+    \ B49-75, B48-75, A39-31, ALU3), and an A4-sized cue card in the middle of one\
+    \ of the metal walls. For the location memory task water-restricted mice were trained to obtain rewards at a location on the\
+    \ virtual linear track. Mice were head-fixed using a RIVETS clamp (Ronal Tool\
+    \ Company, Inc) and ran on a cylindrical treadmill fitted with a rotary encoder\
+    \ (Pewatron). Virtual tracks, generated using Blender3D (blender.com) had length variables lengths and reward zone. These are stored in the trials module of each VR file. The distance visible ahead\
+    \ of the mouse was 50 cm. The reward zone was either marked by distinct vertical\
+    \ green and black bars on beaconed trials, or was not marked by a visual cue at\
+    \ all on non-beaconed. In probe trials no reward was given. A feeding tube placed in front of the animal\
+    \ dispensed 10 % sucrose water rewards (5 - 10 \xB5l per reward) if the mouse stopped in\
+    \ the reward zone. A stop was registered\
+    \ in Blender3D if the speed of the mouse dropped below 3 cm/s. Speed was calculated\
+    \ on a rolling basis from the previous 100 ms at a rate of 60 Hz."
+  virus: none
+  data_collection: Electrophysiological signals were acquired using four tetrodes. In the open arena, motion was tracked used a camera (Logitech B525, 1280 x 720 pixels Webcam,
+    RS components 795-0876) attached to the ceiling of the frame. A custom bonsai tracking script picked up 
+    the TTL pulses delivered to an LED in sight of the tracking camera and out of sight of the freely 
+    exploring mouse. 
+  stimulus_notes: see notes
+Subject:
+  description: bred by Charles River or In house
+  genotype: WT
+  sex: M
+  species: Mus musculus
+  subject_id: inherited
+  weight:
+  date_of_birth: '1905-01-01T08:15:30-05:00'
+  strain: C57BL/6J

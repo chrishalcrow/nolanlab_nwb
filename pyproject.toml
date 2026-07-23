@@ -1,0 +1,20 @@
+[project]
+name = "nolanlab-nwb"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dandi>=0.76.7",
+    "ipykernel>=6.30.1",
+    "loadi-nolanlab",
+    "lxml>=6.0.0",
+    "neuroconv>=0.7.5",
+    "pynwb>=3.1.1",
+    "spatial-manifolds",
+    "spikeinterface>=0.103.0",
+]
+
+[tool.uv.sources]
+loadi-nolanlab = { path = "../loadi_nolanlab", editable = true }
+spatial-manifolds = { path = "../spatial-manifolds" }
